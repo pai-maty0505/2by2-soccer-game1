@@ -1,0 +1,130 @@
+{
+ "env_name": "keeper",
+ "env": {
+  "a_brake": 2.5,
+  "action_repeat": 1,
+  "action_scale": 0.5,
+  "cmd_interval": [
+   3.0,
+   6.0
+  ],
+  "ctrl_dt": 0.02,
+  "duty": 0.55,
+  "episode_length": 1000,
+  "freq": [
+   1.6,
+   2.4
+  ],
+  "impl": "warp",
+  "k_yaw": 3.0,
+  "level": 1,
+  "naconmax": 65536,
+  "njmax": 64,
+  "noise_config": {
+   "level": 1.0,
+   "scales": {
+    "gravity": 0.05,
+    "gyro": 0.2,
+    "joint_pos": 0.02,
+    "joint_vel": 1.0
+   }
+  },
+  "push_force": [
+   10.0,
+   60.0
+  ],
+  "push_interval": [
+   3.0,
+   6.0
+  ],
+  "reward_config": {
+   "avg_t": 0.2,
+   "base_h": 0.66,
+   "scales": {
+    "action_rate": -0.01,
+    "alive": 0.5,
+    "ang_vel_xy": -0.05,
+    "arm_pose": -0.05,
+    "base_height": -10.0,
+    "contact": 1.0,
+    "dof_pos_limits": -1.0,
+    "feet_distance": -10.0,
+    "feet_slip": -0.25,
+    "lin_vel_z": -0.1,
+    "orientation": -2.0,
+    "still": 1.0,
+    "swing_height": 0.5,
+    "target_pos": 2.0,
+    "termination": -50.0,
+    "torques": -1e-05,
+    "tracking_ang_vel": 1.0,
+    "tracking_lin_vel": 3.0
+   },
+   "sigma_ang": 0.3,
+   "sigma_vel": 0.15
+  },
+  "sim_dt": 0.002,
+  "start": 0.5,
+  "swing_h": 0.1,
+  "tgt_fwd": 0.6,
+  "tgt_interval": [
+   1.5,
+   4.0
+  ],
+  "tgt_lat": 1.5,
+  "tgt_stay": 0.25,
+  "tgt_yaw": 0.5,
+  "v_max": 1.5,
+  "vx": [
+   0.3,
+   1.5
+  ],
+  "vy": [
+   -0.3,
+   0.3
+  ],
+  "w_max": 1.5,
+  "wz": [
+   -0.5,
+   0.5
+  ]
+ },
+ "ppo": {
+  "action_repeat": 1,
+  "batch_size": 256,
+  "clipping_epsilon": 0.2,
+  "discounting": 0.97,
+  "entropy_cost": 0.005,
+  "episode_length": 1000,
+  "learning_rate": 0.0003,
+  "max_grad_norm": 1.0,
+  "normalize_observations": true,
+  "num_envs": 4096,
+  "num_evals": 20,
+  "num_minibatches": 32,
+  "num_resets_per_eval": 1,
+  "num_timesteps": 200000000,
+  "num_updates_per_batch": 4,
+  "reward_scaling": 1.0,
+  "unroll_length": 20
+ },
+ "network": {
+  "policy_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "policy_obs_key": "state",
+  "value_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "value_obs_key": "privileged_state"
+ },
+ "sym": true,
+ "seed": 0,
+ "init": null,
+ "from_run": null,
+ "grow": null
+}

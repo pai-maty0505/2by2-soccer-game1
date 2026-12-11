@@ -1,0 +1,21 @@
+{
+ "network": {
+  "policy_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "policy_obs_key": "state",
+  "value_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "value_obs_key": "privileged_state"
+ },
+ "env": {
+  "duty": 0.38,
+  "source": "biped-pass-shoot n_k5"
+ },
+ "sym": true
+}

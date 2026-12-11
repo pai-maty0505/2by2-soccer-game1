@@ -1,0 +1,390 @@
+{
+ "env_name": "guard",
+ "env": {
+  "action_repeat": 1,
+  "action_scale": 0.5,
+  "aim_lead": 0.0,
+  "aim_start": true,
+  "ap_aim": 1.05,
+  "ap_bear": 1.57,
+  "ap_d": [
+   0.3,
+   4.0
+  ],
+  "ap_detour_p": 0.0,
+  "ap_hold": [
+   0.2,
+   1.0
+  ],
+  "ap_stand": [
+   0.5,
+   1.5
+  ],
+  "ap_timeout": 8.0,
+  "ap_walk_on": 0.5,
+  "ball_behind_p": 0.0,
+  "ball_come": 1.05,
+  "ball_come_behind": [
+   1.6,
+   2.9
+  ],
+  "ball_come_side": [
+   1.05,
+   1.6
+  ],
+  "ball_noslip": true,
+  "ball_side_p": 0.5,
+  "ball_v": [
+   0.3,
+   1.2
+  ],
+  "ball_v_behind": [
+   0.0,
+   1.0
+  ],
+  "ball_v_cap": 3.0,
+  "ball_v_side": [
+   -1.0,
+   -1.0
+  ],
+  "ball_x": [
+   0.15,
+   0.45
+  ],
+  "ball_y": 0.1,
+  "brake_duty": 0.6,
+  "brake_p": 0.0,
+  "brake_ramp": [
+   0.8,
+   1.2
+  ],
+  "brake_t": [
+   1.5,
+   3.0
+  ],
+  "cmd_interval": [
+   3.0,
+   6.0
+  ],
+  "ctrl_dt": 0.02,
+  "db_after_t": 1.5,
+  "db_avg_t": 0.5,
+  "db_ball_v": [
+   0.0,
+   1.0
+  ],
+  "db_ball_x": [
+   0.3,
+   0.8
+  ],
+  "db_ball_y": 0.2,
+  "db_change": [
+   100000.0,
+   100000.0
+  ],
+  "db_dir0": 0.6,
+  "db_hard": 2.5,
+  "db_kick_first": [
+   0.0,
+   0.3
+  ],
+  "db_kick_gap": [
+   0.0,
+   0.3
+  ],
+  "db_kick_lead": [
+   0.3,
+   0.8
+  ],
+  "db_kick_ok": [
+   0.15,
+   0.9,
+   0.35
+  ],
+  "db_obs_err": [
+   0.03,
+   0.1
+  ],
+  "db_shoot": true,
+  "db_turn": [
+   0.3,
+   1.0
+  ],
+  "db_v": [
+   0.0,
+   0.0
+  ],
+  "duty": 0.38,
+  "episode_length": 1000,
+  "freq": [
+   1.6,
+   2.0
+  ],
+  "g_after": 4.0,
+  "g_aim_y": 1.5,
+  "g_ball_phi": 1.0471975511965976,
+  "g_ball_r": [
+   2.5,
+   7.0
+  ],
+  "g_ball_v": [
+   2.0,
+   9.0
+  ],
+  "g_clear_bear": 1.4,
+  "g_clear_d": [
+   0.5,
+   3.0
+  ],
+  "g_depth": [
+   0.5,
+   1.2
+  ],
+  "g_grace": 1.0,
+  "g_hold": [
+   0.5,
+   3.0
+  ],
+  "g_mate_x": [
+   3.0,
+   12.0
+  ],
+  "g_mate_y": 5.0,
+  "g_out_p": [
+   0.3,
+   0.3,
+   0.2
+  ],
+  "g_pass_arrive": [
+   0.3,
+   1.5
+  ],
+  "g_pass_lat": 0.4,
+  "g_pass_p": 0.15,
+  "g_pass_r": [
+   4.0,
+   9.0
+  ],
+  "g_shot_p": 0.55,
+  "g_start": [
+   0.3,
+   1.6,
+   1.5,
+   0.6
+  ],
+  "g_wait": [
+   1.0,
+   4.0
+  ],
+  "g_zone": [
+   0.2,
+   4.0,
+   3.5
+  ],
+  "head_move": true,
+  "head_p": 0.05,
+  "head_pitch": [
+   0.0,
+   1.0
+  ],
+  "head_yaw": [
+   -1.2,
+   1.2
+  ],
+  "impl": "warp",
+  "kick_ang": [
+   0.0,
+   0.0
+  ],
+  "kick_ang_obs": false,
+  "kick_first": [
+   0.0,
+   0.3
+  ],
+  "kick_gap": [
+   1.0,
+   2.5
+  ],
+  "kick_hold": [
+   0.2,
+   1.0
+  ],
+  "kick_lead": 1.6,
+  "kick_lead_lo": 0.5,
+  "kick_left_p": 0.5,
+  "kick_steer_p": 0.05,
+  "kick_vt": [
+   1.5,
+   9.0
+  ],
+  "kick_vt_obs": true,
+  "kick_vx": [
+   0.0,
+   0.8
+  ],
+  "kick_vy": [
+   -0.1,
+   0.1
+  ],
+  "kick_win": 0.3,
+  "kick_wz": [
+   -0.3,
+   0.3
+  ],
+  "leg_bad": false,
+  "leg_tol": 0.01,
+  "level": 2,
+  "lift_tol": 0.01,
+  "lift_win": 0.8,
+  "moving_p": 0.0,
+  "naconmax": 196608,
+  "naconmax_per_env": 48,
+  "njmax": 160,
+  "noise_config": {
+   "level": 1.0,
+   "scales": {
+    "gravity": 0.05,
+    "gyro": 0.2,
+    "joint_pos": 0.02,
+    "joint_vel": 1.0
+   }
+  },
+  "obs_err": [
+   0.02,
+   0.05
+  ],
+  "place_lead": [
+   0.6,
+   2.5
+  ],
+  "post": 2.0,
+  "post_brake_p": 0.7,
+  "push_force": [
+   10.0,
+   80.0
+  ],
+  "push_interval": [
+   3.0,
+   6.0
+  ],
+  "reward_config": {
+   "avg_t": 0.5,
+   "base_h": 0.66,
+   "scales": {
+    "action_rate": -0.01,
+    "alive": 0.5,
+    "ang_vel_xy": -0.05,
+    "ap_bump": -50.0,
+    "ap_timeout": -20.0,
+    "arm_pose": -0.05,
+    "bad_touch": -100.0,
+    "ball_dir": 40.0,
+    "ball_lift": -400.0,
+    "ball_speed": 0.0,
+    "ball_vt": 10.0,
+    "ball_vt_lin": 10.0,
+    "base_height": -10.0,
+    "contact": 1.0,
+    "db_ball_near": 0.0,
+    "db_ball_vel": 0.0,
+    "db_hard": 0.0,
+    "db_shin": 0.0,
+    "dof_pos_limits": -1.0,
+    "double_support": -3.0,
+    "feet_distance": -10.0,
+    "feet_slip": -0.25,
+    "flight": 3.0,
+    "g_area": -5.0,
+    "g_block": 2.0,
+    "g_goal": -200.0,
+    "g_recv": 20.0,
+    "g_save": 200.0,
+    "g_touch": 20.0,
+    "kick_lat": 20.0,
+    "kick_reach": 5.0,
+    "lin_vel_z": -0.1,
+    "orientation": -2.0,
+    "post_ang_vel": -1.0,
+    "post_orient": -40.0,
+    "post_yaw": 0.0,
+    "support_lift": 0.0,
+    "support_slip": 0.0,
+    "support_tilt": 0.0,
+    "swing_height": 0.5,
+    "termination": -50.0,
+    "torques": -1e-05,
+    "tracking_ang_vel": 1.5,
+    "tracking_lin_vel": 2.0
+   },
+   "sigma_ang": 0.02,
+   "sigma_db_near": 0.08,
+   "sigma_db_v": 0.1,
+   "sigma_dir": 0.005,
+   "sigma_lat": 0.0009,
+   "sigma_reach": 0.01,
+   "sigma_vel": 0.05,
+   "sigma_vt": 0.25
+  },
+  "roll_t": [
+   1.0,
+   1.5
+  ],
+  "sim_dt": 0.002,
+  "start": 0.5,
+  "start_p": 0.5,
+  "start_states": "models/start_k1_17_40.npz",
+  "support_t": 0.5,
+  "swing_h": 0.1,
+  "touch_dv": 0.3,
+  "vx": [
+   0.0,
+   0.8
+  ],
+  "vy": [
+   -0.15,
+   0.15
+  ],
+  "wz": [
+   -0.5,
+   0.5
+  ]
+ },
+ "ppo": {
+  "action_repeat": 1,
+  "batch_size": 256,
+  "clipping_epsilon": 0.2,
+  "discounting": 0.97,
+  "entropy_cost": 0.005,
+  "episode_length": 1000,
+  "learning_rate": 0.0003,
+  "max_grad_norm": 1.0,
+  "normalize_observations": true,
+  "num_envs": 4096,
+  "num_evals": 50,
+  "num_minibatches": 32,
+  "num_resets_per_eval": 1,
+  "num_timesteps": 1000000000,
+  "num_updates_per_batch": 4,
+  "reward_scaling": 1.0,
+  "unroll_length": 20
+ },
+ "network": {
+  "policy_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "policy_obs_key": "state",
+  "value_hidden_layer_sizes": [
+   512,
+   256,
+   128
+  ],
+  "value_obs_key": "privileged_state"
+ },
+ "sym": true,
+ "seed": 0,
+ "init": "models/guard1/params.pkl",
+ "from_run": null,
+ "grow": null
+}
